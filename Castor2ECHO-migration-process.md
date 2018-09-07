@@ -1,4 +1,4 @@
-The DIRAC storage element (SE) to be transferred
+## The DIRAC storage elements (SE) to be transferred
 
 * RAL_MC-DST (Done)
 * RAL-DST (Ongoing)
@@ -10,7 +10,7 @@ The aim is to do a first pass of the transfers and then one (or maybe two) passe
 
 https://its.cern.ch/jira/browse/LHCBDIRAC-798
 
-For each storage element :
+## For each storage element :
 
 * Get the list of files known to (LHCb)DIRAC from the DFC using the following command, replacing 'RAL_MC-DST' with your favourite SE from the above list. This command has to be run from within CERN (lxplus) as the dbod will not allow connections from outside CERN
 
