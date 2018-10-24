@@ -10,6 +10,10 @@ The aim is to do a first pass of the transfers and then one (or maybe two) passe
 
 https://its.cern.ch/jira/browse/LHCBDIRAC-798
 
+* Chris Haen's notes on exactly how to compare the DFC and the ECHO dump is at
+
+https://its.cern.ch/jira/browse/LHCBDIRAC-798?focusedCommentId=2179702&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-2179702
+
 ## For each storage element :
 
 * Get the list of files known to (LHCb)DIRAC from the DFC using the following command, replacing 'RAL_MC-DST' with your favourite SE from the above list. This command has to be run from within CERN (lxplus) as the dbod will not allow connections from outside CERN
