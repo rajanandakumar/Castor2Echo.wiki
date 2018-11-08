@@ -1,3 +1,4 @@
+```bash
 # Note that all the below has been tested on lxplus7 on 8 November 2018
 # This cannot be completely automatised right now due to a few quirks that
 # need to be handled by hand.
@@ -26,3 +27,4 @@ sed -e '/SEName/d' -e 's/\t/;/g' -i fc.csv
 # Run the comparison. Note that the default python (on CVMFS) will fail as it misses
 # the IPython.core.interactiveshell. It works from the system installed python though
 /usr/bin/python cmp-echo-dump.py
+```
