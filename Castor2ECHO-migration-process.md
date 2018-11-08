@@ -23,3 +23,5 @@ mysql -u DiracRO -p -h dbod-dfc -P 5506 FileCatalogDB -e "SELECT CONCAT(d.Name, 
 ``
 
 * Start submitting the transfers in turn using the file fc.csv created above (rename it as you please and use that file name)
+
+Refer to the [sister wiki](https://github.com/rajanandakumar/Castor2Echo/wiki/Casto2Echo-migration-:-(Re)Sync-ing-a-given-SE) for how to (Re)Sync the SEs after the transfers for it are done.
