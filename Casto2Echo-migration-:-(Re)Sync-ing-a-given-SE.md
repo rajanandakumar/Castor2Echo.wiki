@@ -33,4 +33,9 @@ sed -e '/lfn/d' -i dataNotCopied.csv
 # And now you should have a "dataNotCopied.csv" file of just LFNs which you can pass to the copy scripts
 # on lxplus7 to do the syncing.
 
+### NOTE : You will find another file "dataToBeRemoved.csv" also created by the dump script above.
+### Please ignore this. This is not valid until all the SEs are synchronised. Until then, spurious
+### good files will also be listed here.
+### And in any case, ALWAYS BEWARE OF DELETING FILES. It is not an operation to be done lazily.
+
 ```
