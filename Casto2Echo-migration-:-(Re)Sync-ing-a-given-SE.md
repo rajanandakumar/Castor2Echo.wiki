@@ -27,4 +27,10 @@ sed -e '/SEName/d' -e 's/\t/;/g' -i fc.csv
 # Run the comparison. Note that the default python (on CVMFS) will fail as it misses
 # the IPython.core.interactiveshell. It works from the system installed python though
 /usr/bin/python cmp-echo-dump.py
+cat dataNotCopiedToRAL.csv | awk -F "," '{print $3}' > dataNotCopied.csv
+sed -e '/lfn/d' -i dataNotCopied.csv
+
+# And now you should have a "dataNotCopied.csv" file of just LFNs which you can pass to the copy scripts
+# on lxplus7 to do the syncing.
+
 ```
