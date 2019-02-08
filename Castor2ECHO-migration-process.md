@@ -1,10 +1,10 @@
 ## The DIRAC storage elements (SE) to be transferred
 
-* RAL_MC-DST (Done)
-* RAL-DST (Ongoing)
-* RAL-USER
-* RAL-FAILOVER
-* RAL-BUFFER
+* RAL_MC-DST (Done + 2 re-syncs)
+* RAL-DST (Done + 2 re-syncs)
+* RAL-USER (Done)
+* RAL-FAILOVER (Migrated in Dec 2018)
+* RAL-BUFFER (Ongoing)
 
 The aim is to do a first pass of the transfers and then one (or maybe two) passes to synchronise the extra files before switching the DIRAC endpoints from Castor to Echo. This issue is also being tracked in JIRA
 
