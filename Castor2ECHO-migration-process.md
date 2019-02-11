@@ -4,7 +4,7 @@
 * RAL-DST (Done + 2 re-syncs)
 * RAL-USER (Done)
 * RAL-FAILOVER (Migrated in Dec 2018)
-* RAL-BUFFER (Ongoing)
+* RAL-BUFFER (Done)
 
 The aim is to do a first pass of the transfers and then one (or maybe two) passes to synchronise the extra files before switching the DIRAC endpoints from Castor to Echo. This issue is also being tracked in JIRA
 
